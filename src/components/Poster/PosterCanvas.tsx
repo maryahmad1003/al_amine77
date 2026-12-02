@@ -23,7 +23,7 @@ export function PosterCanvas() {
       {/* Affiche officielle — fond jamais modifié */}
       <Image
         src={TEMPLATE_CONFIG.background}
-        alt="affiche a la 22 eme edition de la ziarra dedie a mame astou ndianka"
+        alt="Affiche de la 4ème édition du Ndioukeul Baye Cheikh Ahmed Tidiane Sy Al Amine"
         fill
         priority
         unoptimized
@@ -40,7 +40,7 @@ export function PosterCanvas() {
         animate={{ opacity: 1 }}
         whileHover="hover"
         transition={{ duration: 0.5 }}
-        className="group absolute rounded-full cursor-pointer outline-none focus-visible:ring-4 focus-visible:ring-[#14643b]/50"
+        className="group absolute rounded-full cursor-pointer outline-none focus-visible:ring-4 focus-visible:ring-[#0f3d8a]/50"
         style={{
           left: `${circle.leftPercent}%`,
           top: `${circle.topPercent}%`,
@@ -50,14 +50,15 @@ export function PosterCanvas() {
       >
         <motion.div
           variants={{
-            hover: { boxShadow: "0 0 0 5px rgba(20, 100, 59, 0.2)" },
+            hover: { boxShadow: "0 0 0 5px rgba(15, 61, 138, 0.2)" },
           }}
           className="absolute inset-0 rounded-full flex flex-col items-center justify-center gap-2 transition-shadow"
         >
-          <Camera className="text-[#14643b]" size="24%" strokeWidth={1.8} />
-          <span className="text-[#14643b] text-xs sm:text-sm font-semibold tracking-tight text-center px-2 leading-tight">
-            Ajoutez votre photo
-          </span>
+          <Camera
+            className="text-[#0f3d8a] opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100"
+            size="24%"
+            strokeWidth={1.8}
+          />
         </motion.div>
       </motion.button>
 

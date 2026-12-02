@@ -5,6 +5,7 @@ import { PosterCanvas } from "@/components/Poster/PosterCanvas";
 import { CropModal } from "@/components/Cropper/CropModal";
 import { ResultOverlay } from "@/components/Poster/ResultOverlay";
 import { usePosterStore } from "@/store/usePosterStore";
+import { POSTER_ASPECT_RATIO } from "@/utils/geometry";
 
 export default function Home() {
   const error = usePosterStore((s) => s.error);
@@ -17,7 +18,7 @@ export default function Home() {
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.5, ease: "easeOut" }}
         className="relative shrink-0 overflow-hidden rounded-none bg-white sm:max-w-[calc(100vw-3rem)] sm:rounded-2xl sm:shadow-2xl"
-        style={{ width: "min(100vw, 51.5svh, 800px)" }}
+        style={{ width: `min(100vw, ${POSTER_ASPECT_RATIO * 80}svh, 800px)` }}
       >
         <PosterCanvas />
       </motion.div>

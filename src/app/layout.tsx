@@ -3,9 +3,9 @@ import { Toaster } from "sonner";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "J'y serai, a la ziarra",
+  title: "J'y serai — Ndioukeul Baye Cheikh Ahmed Tidiane Sy Al Amine",
   description:
-    "Ajoutez votre photo",
+    "Ajoutez votre photo à l'affiche de la 4ème édition du Ndioukeul.",
 };
 
 export const viewport: Viewport = {

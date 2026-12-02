@@ -6,17 +6,17 @@
 
 export const TEMPLATE_CONFIG = {
   /** Image de fond officielle (affiche complète, non modifiable) */
-  background: "/assets/affiche-personnalisee.png",
+  background: "/assets/image.png",
 
   /** Dimensions natives de l'image de fond (px) */
-  width: 387,
-  height: 691,
+  width: 591,
+  height: 780,
 
   /** Zone circulaire réservée à la photo de l'utilisateur (coordonnées en px, base = width/height ci-dessus) */
   circle: {
-    centerX: 193,
-    centerY: 326,
-    radius: 84,
+    centerX: 181,
+    centerY: 609,
+    radius: 119,
   },
 
   /** La photo remplit le cercle sans marge blanche */
@@ -28,21 +28,21 @@ export const TEMPLATE_CONFIG = {
   export: {
     mimeType: "image/png" as const,
     quality: 1,
-    fileName: "ziarra_mame_asta_ndianka.png",
+    fileName: "ndioukeul_baye_cheikh_ahmed_tidiane_sy_al_amine.png",
   },
 } as const;
 
 export const EVENT_INFO = {
-  editionLabel: "22ème édition",
-  editionTitle: "ziarra dédiée à Mame Astou Ndianka",
-  eventName: "mere de notre guide sprituelle",
-  eventNameSecondary: "kaolack",
-  date: "12 decembre",
-  location: "kaolack",
-  time: "",
+  editionLabel: "4ème édition",
+  editionTitle: "Ndioukeul",
+  eventName: "Ndioukeul Baye Cheikh Ahmed Tidiane Sy Al Amine",
+  eventNameSecondary: "Baye Cheikh Ahmed Tidiane Sy Al Amine",
+  date: "Samedi 12 décembre 2026",
+  location: "Keur Massar Mtoa, côté terminus 71",
+  time: "À partir de 18h",
   ctaText: "J'y serai",
-  contactPhones: ["785423763", "775795596", "774572659"],
-  organizer: "Medina Baye Kaolack",
+  contactPhones: ["771998467", "776419201"],
+  organizer: "Nouroul Bassare",
 } as const;
 
 /** Coordonnées relatives (en % de la largeur/hauteur du cercle) utilisées par le recadreur */
